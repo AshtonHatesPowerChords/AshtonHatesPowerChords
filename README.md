@@ -1,4 +1,5 @@
 # PONY TOWNS JOHN LENNON!
+<sub> PS: Self nominated but still checks out!<sub/>
 
 ![image alt](https://github.com/AshtonHatesPowerChords/AshtonHatesPowerChords/blob/3b88d81bb9199fcbd2c0f6d5ccdb429ae3786f4c/Screenshot%202026-11-21%20081912.png)
 
