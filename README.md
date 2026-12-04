@@ -11,3 +11,5 @@
 ![image alt](https://github.com/AshtonHatesPowerChords/AshtonHatesPowerChords/blob/dfaf28c1964d3401ac173fc7a1f48b30fcaa70f4/drooooolll.jpg)
 
 Hello! Feel free to C+H if you're my friend. Whisper to C+H if ur not my friend but if ur a beatles fan feel free to C+H!!
+
+<meta name="kicya-site-verification" content="2816024857c1f312d799e1060281de81de62f1058dc21246b4103bcff8bff51f">
