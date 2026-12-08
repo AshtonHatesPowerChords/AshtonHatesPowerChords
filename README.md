@@ -12,4 +12,4 @@
 
 Hello! Feel free to C+H if you're my friend. Whisper to C+H if ur not my friend but if ur a beatles fan feel free to C+H!!
 
-<meta name="kicya-site-verification" content="ab85b37a3360cfc877226e743ae16f81f6466b8c46e1fe0de6b6cf8286a61e5f">
+# Beatles Obby Players IWEC (Especially if you're on the leaderboard.)
