@@ -6,7 +6,7 @@
 ### AO3: LennstarrCEO
 <sub>PLEASE CHECK OUT MY STRAWPAGE AND ATA, Sign my ATA please:<sub/>
 
-<sub>https://happyjusttodancewithyou.straw.page/, https://thebeatlez.atabook.org/<sub/>
+<sub>https://johnlennstarr.straw.page, https://thebeatlez.atabook.org/<sub/>
 
 ![image alt](https://github.com/AshtonHatesPowerChords/AshtonHatesPowerChords/blob/dfaf28c1964d3401ac173fc7a1f48b30fcaa70f4/drooooolll.jpg)
 
