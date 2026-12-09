@@ -4,9 +4,11 @@
 ![image alt](https://github.com/AshtonHatesPowerChords/AshtonHatesPowerChords/blob/3b88d81bb9199fcbd2c0f6d5ccdb429ae3786f4c/Screenshot%202026-11-21%20081912.png)
 
 ### AO3: LennstarrCEO
-<sub>PLEASE CHECK OUT MY STRAWPAGE AND ATA, Sign my ATA please:<sub/>
+<sub>  Check out my strawpage and Ata book<sub/>
 
-<sub>https://johnlennstarr.straw.page, https://thebeatlez.atabook.org/<sub/>
+<sub> [Straw](https://johnlennstarr.straw.page) [ATA](https://thebeatlez.atabook.org/)<sub/>
+
+<sub> pls sign my ATA<sub/>
 
 ![image alt](https://github.com/AshtonHatesPowerChords/AshtonHatesPowerChords/blob/dfaf28c1964d3401ac173fc7a1f48b30fcaa70f4/drooooolll.jpg)
 
